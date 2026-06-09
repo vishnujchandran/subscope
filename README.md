@@ -39,7 +39,7 @@ python -m subscope --domain example.com --out ./output --json
 ### 1) Clone repository
 
 ```bash
-git clone <your-repo-url>
+git clone git@github.com:vishnujchandran/subscope.git
 cd subscope
 ```
 
