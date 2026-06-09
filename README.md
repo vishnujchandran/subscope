@@ -235,4 +235,3 @@ Release instructions are in `docs/release.md`.
 ## License
 
 MIT
-# subscope
