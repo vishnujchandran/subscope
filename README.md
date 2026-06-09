@@ -1,6 +1,6 @@
 # subscope
 
-`subscope` is a production-style Python CLI for passive subdomain enumeration.
+`subscope` is a Python CLI for passive subdomain enumeration.
 It wraps common external tools, merges their outputs, normalizes results, and writes clean reports.
 
 ## Quick Start
